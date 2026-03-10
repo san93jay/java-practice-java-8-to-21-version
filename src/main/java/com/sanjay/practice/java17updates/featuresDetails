@@ -1,0 +1,11 @@
+gives developers fine-grained control over inheritance hierarchies by explicitly defining which other classes or interfaces can extend or implement them.
+Key Concepts
+Restricted Inheritance: Unlike regular classes that are open for extension by default (unless marked final), a sealed class uses the sealed modifier and a permits clause to list the only allowed subclasses. Any other class attempting to extend it will cause a compilation error.
+Keywords: The feature introduces three contextual keywords:
+sealed: Used on the superclass/interface to declare it as sealed.
+permits: Used in the declaration of the sealed type to specify its direct permitted subclasses.
+non-sealed: Used on a permitted subclass to break the seal, allowing any class to extend it further (reverting to normal inheritance behavior).
+Permitted Subclass Modifiers: Every permitted subclass of a sealed class must be declared with one of the following modifiers:
+final: No further extension is allowed.
+sealed: Further extension is allowed, but also restricted to its own permitted subclasses.
+non-sealed: Open for extension by any class.

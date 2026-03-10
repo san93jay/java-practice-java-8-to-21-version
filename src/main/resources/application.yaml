@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: sanjay-java-practice
+  datasource:
+      url: jdbc:postgresql://${PG_HOST:localhost}:${PG_PORT:5432}/microservicedb
+      username: postgres
+      password: sanjayuma
+      driverClassName: org.postgresql.Driver
+  jpa:
+      hibernate:
+        ddl-auto: update # Options: none, update, create, create-drop, validate
+      show-sql: true
+      database-platform: org.hibernate.dialect.PostgreSQLDialect
+      # Or, using the full properties format:
+#      properties:
+#        hibernate.dialect: org.hibernate.dialect.PostgreSQLDialect
+server:
+   port: 8081
+
+app:
+  a:
+    value: 20
